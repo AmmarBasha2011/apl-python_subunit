@@ -1,20 +1,20 @@
 {
-  "name": "python_subunit",
-  "package": "python-subunit",
-  "version": "1.0.0",
-  "title": "مكتبة python_subunit — مكتبة subunit للغة APL للغة APL",
-  "description": "مكتبة subunit للغة APL. كلمات عربية للغة APL تلف حزمة subunit.",
-  "entry": "python_subunit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-subunit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_subunit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_subunit"
+ "name": "python_subunit",
+ "package": "python-subunit",
+ "version": "1.0.0",
+ "title": "مكتبة python_subunit للغة APL",
+ "description": "مكتبة subunit للغة APL. كلمات عربية للغة APL تلف حزمة subunit.",
+ "entry": "python_subunit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-subunit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_subunit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_subunit"
 }
